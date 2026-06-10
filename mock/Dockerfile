@@ -7,6 +7,6 @@ RUN npm install json-server
 
 COPY mock ./mock
 
-EXPOSE 3001
+EXPOSE 4002
 
-CMD ["npx", "json-server", "--watch", "mock/db.json", "--port", "3001", "--host", "0.0.0.0", "--middlewares", "mock/middleware.cjs"]
+CMD ["npx", "json-server", "--watch", "mock/db.json", "--port", "4002", "--host", "0.0.0.0", "--middlewares", "mock/middleware.cjs"]

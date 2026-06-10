@@ -11,4 +11,8 @@ RUN npm run build
 
 EXPOSE 3000
 
-CMD ["npm", "run", "preview", "--", "--host", "0.0.0.0"]
+ENV PORT=3000 \
+    MOCK_SERVER_HOST=mock-server \
+    MOCK_SERVER_PORT=4002
+
+CMD ["node", "proxy-server.mjs"]
